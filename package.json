@@ -1,0 +1,18 @@
+{
+  "name": "remotion2",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts",
+    "render:all": "mkdir -p out && npm run render -- LowerThird out/lower-third.mp4 && npm run render -- KineticTitle out/kinetic-title.mp4 && npm run render -- LogoBug out/logo-bug.mp4 && npm run render -- Playground out/playground.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.419",
+    "@types/react": "^19.2.13",
+    "@types/react-dom": "^19.2.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "remotion": "^4.0.419",
+    "typescript": "^5.9.3"
+  }
+}
